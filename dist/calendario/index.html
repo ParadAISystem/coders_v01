@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="es" data-astro-cid-37fxchfa> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="generator" content="Astro v5.15.1"><!-- Primary Meta Tags --><title>Calendario de Eventos - Coders &amp; Co.</title><meta name="title" content="Calendario de Eventos - Coders &#38; Co."><meta name="description" content="Descubre y participa en nuestros workshops, hackathons, meetups y conferencias para desarrolladores"><link rel="canonical" href="http://localhost:4321/calendario/"><!-- Open Graph / Facebook --><meta property="og:type" content="website"><meta property="og:url" content="http://localhost:4321/calendario/"><meta property="og:title" content="Calendario de Eventos - Coders &#38; Co."><meta property="og:description" content="Descubre y participa en nuestros workshops, hackathons, meetups y conferencias para desarrolladores"><meta property="og:image" content="http://localhost:4321/og-image.png"><!-- Twitter --><meta property="twitter:card" content="summary_large_image"><meta property="twitter:url" content="http://localhost:4321/calendario/"><meta property="twitter:title" content="Calendario de Eventos - Coders &#38; Co."><meta property="twitter:description" content="Descubre y participa en nuestros workshops, hackathons, meetups y conferencias para desarrolladores"><meta property="twitter:image" content="http://localhost:4321/og-image.png"><!-- Fonts optimizados con preconnect --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- Carga async con font-display: swap para evitar FOIT --><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Roboto:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Roboto:wght@400;500&display=swap"></noscript><!-- Fallback fonts inmediatos --><link rel="stylesheet" href="/_astro/_id_.Ce1cas9x.css"></head> <body data-astro-cid-37fxchfa> <!-- InteractiveBackground solo en desktop y después de idle --> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="2wxJ76" prefix="r4" component-url="/_astro/InteractiveBackground.CobdROOE.js" component-export="InteractiveBackground" renderer-url="/_astro/client.BfPWZUkF.js" props="{&quot;data-astro-cid-37fxchfa&quot;:[0,true]}" ssr client="idle" opts="{&quot;name&quot;:&quot;InteractiveBackground&quot;,&quot;value&quot;:true}" await-children><div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none"><div class="absolute inset-0 bg-gradient-to-br from-[var(--color-base-200)] via-[var(--color-base-200)] to-[var(--color-base-100)] opacity-100"></div><div class="absolute inset-0 opacity-0 transition-opacity duration-500" style="background:radial-gradient(circle 600px at 50% 50%, 
+            rgba(155, 35, 234, 0.15) 0%, 
+            rgba(251, 61, 255, 0.1) 25%, 
+            rgba(255, 33, 100, 0.05) 50%, 
+            transparent 100%);opacity:0"></div><div class="absolute w-[500px] h-[500px] rounded-full blur-[120px] opacity-20" style="background:radial-gradient(circle, rgba(155, 35, 234, 0.4) 0%, transparent 70%);top:10%;left:10%"></div><div class="absolute w-[400px] h-[400px] rounded-full blur-[100px] opacity-20" style="background:radial-gradient(circle, rgba(251, 61, 255, 0.3) 0%, transparent 70%);top:50%;right:10%"></div><div class="absolute w-[350px] h-[350px] rounded-full blur-[90px] opacity-15" style="background:radial-gradient(circle, rgba(255, 33, 100, 0.3) 0%, transparent 70%);bottom:10%;left:30%"></div><div class="absolute inset-0 opacity-[0.03]" style="background-image:radial-gradient(circle, rgba(255, 255, 255, 0.8) 1px, transparent 1px);background-size:50px 50px"></div><div class="absolute inset-0 bg-gradient-radial from-transparent via-transparent to-[var(--color-base-200)] opacity-60"></div></div><!--astro:end--></astro-island> <div class="min-h-screen flex flex-col relative z-0" data-astro-cid-37fxchfa> <!-- Header se hidrata después de idle para no bloquear FCP --> <astro-island uid="Z1u87UW" prefix="r5" component-url="/_astro/Header.CsTsjjeD.js" component-export="Header" renderer-url="/_astro/client.BfPWZUkF.js" props="{&quot;data-astro-cid-37fxchfa&quot;:[0,true]}" ssr client="idle" opts="{&quot;name&quot;:&quot;Header&quot;,&quot;value&quot;:true}" await-children><link rel="preload" as="image" href="/logo_cod.png"/><div class="fixed top-0 left-0 right-0 z-50 px-4 md:px-6"><header class="header-container relative "><div class="absolute inset-0 rounded-[inherit] pointer-events-none transition-opacity duration-300" style="background:linear-gradient(135deg, rgba(155, 35, 234, 0.15) 0%, rgba(251, 61, 255, 0.15) 50%, rgba(255, 33, 100, 0.15) 100%);padding:1px;-webkit-mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0.7"></div><div class="absolute inset-0 -z-10 rounded-[inherit] pointer-events-none transition-shadow duration-300" style="box-shadow:0 4px 24px rgba(0, 0, 0, 0.3), 0 2px 12px rgba(155, 35, 234, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.03)"></div><div class="max-w-7xl mx-auto h-full flex items-center justify-between relative z-10"><a href="/" class="flex items-center gap-2 md:gap-3 z-10 header-logo"><img src="/logo_cod.png" alt="Coders &amp; Co." class="header-logo-img"/><span class="hidden sm:block font-black bg-gradient-to-r from-[var(--color-primary)] via-[var(--color-secondary)] to-[var(--color-accent)] bg-clip-text text-transparent header-logo-text">Coders &amp; Co.</span></a><nav class="hidden lg:flex items-center gap-8"><a href="/" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] font-medium relative group nav-link">Inicio<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-secondary)] group-hover:w-full transition-all duration-300"></span></a><a href="/recursos" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] font-medium relative group nav-link">Recursos<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-secondary)] group-hover:w-full transition-all duration-300"></span></a><a href="/calendario" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] font-medium relative group nav-link">Calendario<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-secondary)] group-hover:w-full transition-all duration-300"></span></a><a href="/repositorios" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] font-medium relative group nav-link">Repositorios<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-secondary)] group-hover:w-full transition-all duration-300"></span></a><a href="/comunidad" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] font-medium relative group nav-link">Comunidad<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-secondary)] group-hover:w-full transition-all duration-300"></span></a></nav><div class="hidden lg:flex items-center gap-3"><a href="/login"><button class="inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-base-200)] disabled:opacity-50 disabled:cursor-not-allowed text-[var(--color-text-primary)] hover:bg-[var(--color-base-100)] focus:ring-[var(--color-muted)] px-3 py-1.5 text-sm">Iniciar Sesión</button></a><a href="/register"><button class="inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-base-200)] disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-secondary)] text-white hover:opacity-90 focus:ring-[var(--color-primary)] px-3 py-1.5 text-sm">Registrarse</button></a></div><button class="lg:hidden text-[var(--color-text-primary)] p-2 rounded-full hover:bg-[var(--color-base-200)] transition-colors mobile-menu-btn" aria-label="Toggle menu"><svg class="w-6 h-6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" stroke="currentColor"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button></div></header><div class="lg:hidden overflow-hidden transition-all duration-300 ease-in-out" style="height:0;opacity:0;max-height:0"><div class="mt-2 mx-0 bg-[var(--color-base-100)]/40 backdrop-blur-2xl rounded-[40px] relative" style="box-shadow:0 8px 32px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(155, 35, 234, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.05)"><div class="absolute inset-0 rounded-[40px]" style="background:linear-gradient(135deg, rgba(155, 35, 234, 0.15) 0%, rgba(251, 61, 255, 0.15) 50%, rgba(255, 33, 100, 0.15) 100%);padding:1px;-webkit-mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude"></div><nav class="flex flex-col gap-2 p-6 relative z-10"><a href="/" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] transition-colors font-medium py-3 px-4 rounded-full hover:bg-[var(--color-base-100)]/50 mobile-nav-item" style="animation:none">Inicio</a><a href="/recursos" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] transition-colors font-medium py-3 px-4 rounded-full hover:bg-[var(--color-base-100)]/50 mobile-nav-item" style="animation:none">Recursos</a><a href="/calendario" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] transition-colors font-medium py-3 px-4 rounded-full hover:bg-[var(--color-base-100)]/50 mobile-nav-item" style="animation:none">Calendario</a><a href="/repositorios" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] transition-colors font-medium py-3 px-4 rounded-full hover:bg-[var(--color-base-100)]/50 mobile-nav-item" style="animation:none">Repositorios</a><a href="/comunidad" class="text-[var(--color-text-primary)] hover:text-[var(--color-primary)] transition-colors font-medium py-3 px-4 rounded-full hover:bg-[var(--color-base-100)]/50 mobile-nav-item" style="animation:none">Comunidad</a><div class="flex flex-col gap-3 pt-4 mt-2 border-t border-[var(--color-base-100)]/30"><a href="/login"><button class="inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-base-200)] disabled:opacity-50 disabled:cursor-not-allowed text-[var(--color-text-primary)] hover:bg-[var(--color-base-100)] focus:ring-[var(--color-muted)] px-4 py-2 text-base w-full">Iniciar Sesión</button></a><a href="/register"><button class="inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-base-200)] disabled:opacity-50 disabled:cursor-not-allowed bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-secondary)] text-white hover:opacity-90 focus:ring-[var(--color-primary)] px-4 py-2 text-base w-full">Registrarse</button></a></div></nav></div></div><style>
+        @keyframes slideIn {
+          from {
+            opacity: 0;
+            transform: translateX(-20px);
+          }
+          to {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+        
+        .nav-link {
+          transition: color 0.2s ease-out, transform 0.2s ease-out;
+        }
+        
+        .nav-link:hover {
+          transform: translateY(-2px);
+        }
+        
+        .nav-link:active {
+          transform: scale(0.95);
+        }
+        
+        .mobile-menu-btn:active {
+          transform: scale(0.9);
+        }
+        
+        .header-container {
+          transform: translateZ(0);
+          backface-visibility: hidden;
+          -webkit-font-smoothing: antialiased;
+        }
+      </style></div><!--astro:end--></astro-island> <main class="flex-1 pt-24 md:pt-28" data-astro-cid-37fxchfa>  <div class="max-w-7xl mx-auto px-6">  <section class="py-12"> <div class="max-w-7xl mx-auto px-4">  <div class="mb-12"> <h1 class="text-4xl md:text-5xl font-black text-[var(--color-text-primary)] mb-4">
+Calendario de Eventos
+</h1> <p class="text-lg text-[var(--color-text-secondary)] max-w-3xl">
+Participa en workshops, hackathons, meetups y conferencias. Aprende, conecta y crece junto a la comunidad.
+</p> </div>  <script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><astro-island uid="2gpTUn" prefix="r3" component-url="/_astro/CalendarioApp.DSydAfRJ.js" component-export="default" renderer-url="/_astro/client.BfPWZUkF.js" props="{&quot;events&quot;:[1,[[0,{&quot;id&quot;:[0,&quot;1&quot;],&quot;title&quot;:[0,&quot;Workshop: Introducción a React&quot;],&quot;description&quot;:[0,&quot;Aprende los fundamentos de React desde cero. Construiremos una aplicación completa paso a paso.&quot;],&quot;type&quot;:[0,&quot;workshop&quot;],&quot;date&quot;:[0,&quot;2025-11-15&quot;],&quot;start_time&quot;:[0,&quot;18:00&quot;],&quot;end_time&quot;:[0,&quot;20:00&quot;],&quot;location&quot;:[0,&quot;Centro de Innovación Tech&quot;],&quot;location_type&quot;:[0,&quot;presencial&quot;],&quot;organizer&quot;:[0,&quot;María González&quot;],&quot;organizer_avatar&quot;:[0,&quot;https://i.pravatar.cc/150?img=5&quot;],&quot;max_attendees&quot;:[0,30],&quot;current_attendees&quot;:[0,18],&quot;tags&quot;:[1,[[0,&quot;react&quot;],[0,&quot;frontend&quot;],[0,&quot;javascript&quot;],[0,&quot;beginner&quot;]]],&quot;difficulty&quot;:[0,&quot;beginner&quot;],&quot;thumbnail_url&quot;:[0,&quot;https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&amp;q=80&quot;],&quot;created_at&quot;:[0,&quot;2025-10-20T10:00:00Z&quot;],&quot;updated_at&quot;:[0,&quot;2025-10-20T10:00:00Z&quot;],&quot;is_full&quot;:[0,false],&quot;is_registered&quot;:[0,false],&quot;status&quot;:[0,&quot;upcoming&quot;]}],[0,{&quot;id&quot;:[0,&quot;2&quot;],&quot;title&quot;:[0,&quot;Hackathon de IA 2025&quot;],&quot;description&quot;:[0,&quot;48 horas de código intensivo. Forma un equipo y construye una solución innovadora con IA.&quot;],&quot;type&quot;:[0,&quot;hackathon&quot;],&quot;date&quot;:[0,&quot;2025-11-22&quot;],&quot;start_time&quot;:[0,&quot;09:00&quot;],&quot;end_time&quot;:[0,&quot;18:00&quot;],&quot;location_type&quot;:[0,&quot;online&quot;],&quot;online_url&quot;:[0,&quot;https://meet.example.com/hackathon&quot;],&quot;organizer&quot;:[0,&quot;Coders &amp; Co.&quot;],&quot;max_attendees&quot;:[0,100],&quot;current_attendees&quot;:[0,67],&quot;tags&quot;:[1,[[0,&quot;ia&quot;],[0,&quot;machine-learning&quot;],[0,&quot;python&quot;],[0,&quot;hackathon&quot;]]],&quot;difficulty&quot;:[0,&quot;intermediate&quot;],&quot;thumbnail_url&quot;:[0,&quot;https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&amp;q=80&quot;],&quot;created_at&quot;:[0,&quot;2025-10-18T10:00:00Z&quot;],&quot;updated_at&quot;:[0,&quot;2025-10-18T10:00:00Z&quot;],&quot;is_full&quot;:[0,false],&quot;is_registered&quot;:[0,true],&quot;status&quot;:[0,&quot;upcoming&quot;]}],[0,{&quot;id&quot;:[0,&quot;3&quot;],&quot;title&quot;:[0,&quot;Meetup: Tendencias en Web Development&quot;],&quot;description&quot;:[0,&quot;Networking y charlas sobre las últimas tecnologías web. Café y snacks incluidos.&quot;],&quot;type&quot;:[0,&quot;meetup&quot;],&quot;date&quot;:[0,&quot;2025-11-08&quot;],&quot;start_time&quot;:[0,&quot;19:00&quot;],&quot;end_time&quot;:[0,&quot;21:00&quot;],&quot;location&quot;:[0,&quot;Coworking Space Downtown&quot;],&quot;location_type&quot;:[0,&quot;presencial&quot;],&quot;organizer&quot;:[0,&quot;Juan Pérez&quot;],&quot;organizer_avatar&quot;:[0,&quot;https://i.pravatar.cc/150?img=12&quot;],&quot;max_attendees&quot;:[0,50],&quot;current_attendees&quot;:[0,42],&quot;tags&quot;:[1,[[0,&quot;networking&quot;],[0,&quot;web&quot;],[0,&quot;javascript&quot;],[0,&quot;trends&quot;]]],&quot;difficulty&quot;:[0,&quot;all&quot;],&quot;thumbnail_url&quot;:[0,&quot;https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&amp;q=80&quot;],&quot;created_at&quot;:[0,&quot;2025-10-15T10:00:00Z&quot;],&quot;updated_at&quot;:[0,&quot;2025-10-15T10:00:00Z&quot;],&quot;is_full&quot;:[0,false],&quot;is_registered&quot;:[0,false],&quot;status&quot;:[0,&quot;upcoming&quot;]}],[0,{&quot;id&quot;:[0,&quot;4&quot;],&quot;title&quot;:[0,&quot;Webinar: Arquitectura de Microservicios&quot;],&quot;description&quot;:[0,&quot;Descubre cómo diseñar y escalar aplicaciones con microservicios. Casos de uso reales.&quot;],&quot;type&quot;:[0,&quot;webinar&quot;],&quot;date&quot;:[0,&quot;2025-11-05&quot;],&quot;start_time&quot;:[0,&quot;17:00&quot;],&quot;end_time&quot;:[0,&quot;18:30&quot;],&quot;location_type&quot;:[0,&quot;online&quot;],&quot;online_url&quot;:[0,&quot;https://zoom.us/j/example&quot;],&quot;organizer&quot;:[0,&quot;Carlos Rodríguez&quot;],&quot;organizer_avatar&quot;:[0,&quot;https://i.pravatar.cc/150?img=33&quot;],&quot;max_attendees&quot;:[0,200],&quot;current_attendees&quot;:[0,156],&quot;tags&quot;:[1,[[0,&quot;backend&quot;],[0,&quot;microservices&quot;],[0,&quot;architecture&quot;],[0,&quot;cloud&quot;]]],&quot;difficulty&quot;:[0,&quot;advanced&quot;],&quot;created_at&quot;:[0,&quot;2025-10-10T10:00:00Z&quot;],&quot;updated_at&quot;:[0,&quot;2025-10-10T10:00:00Z&quot;],&quot;is_full&quot;:[0,false],&quot;is_registered&quot;:[0,false],&quot;status&quot;:[0,&quot;upcoming&quot;]}],[0,{&quot;id&quot;:[0,&quot;5&quot;],&quot;title&quot;:[0,&quot;Conferencia: DevOps en la Práctica&quot;],&quot;description&quot;:[0,&quot;Jornada completa sobre CI/CD, containerización y deployment automatizado.&quot;],&quot;type&quot;:[0,&quot;conference&quot;],&quot;date&quot;:[0,&quot;2025-10-25&quot;],&quot;start_time&quot;:[0,&quot;09:00&quot;],&quot;end_time&quot;:[0,&quot;18:00&quot;],&quot;location&quot;:[0,&quot;Convention Center&quot;],&quot;location_type&quot;:[0,&quot;hibrido&quot;],&quot;online_url&quot;:[0,&quot;https://streaming.example.com/devops&quot;],&quot;organizer&quot;:[0,&quot;Ana Martínez&quot;],&quot;organizer_avatar&quot;:[0,&quot;https://i.pravatar.cc/150?img=47&quot;],&quot;max_attendees&quot;:[0,300],&quot;current_attendees&quot;:[0,285],&quot;tags&quot;:[1,[[0,&quot;devops&quot;],[0,&quot;ci-cd&quot;],[0,&quot;docker&quot;],[0,&quot;kubernetes&quot;]]],&quot;difficulty&quot;:[0,&quot;intermediate&quot;],&quot;thumbnail_url&quot;:[0,&quot;https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&amp;q=80&quot;],&quot;created_at&quot;:[0,&quot;2025-09-15T10:00:00Z&quot;],&quot;updated_at&quot;:[0,&quot;2025-09-15T10:00:00Z&quot;],&quot;is_full&quot;:[0,false],&quot;is_registered&quot;:[0,false],&quot;status&quot;:[0,&quot;completed&quot;]}]]]}" ssr client="load" opts="{&quot;name&quot;:&quot;CalendarioApp&quot;,&quot;value&quot;:true}" await-children><div class="space-y-8"><div class="flex items-center justify-between"><div class="flex items-center gap-4"><h2 class="text-2xl font-black text-[var(--color-text-primary)]">Calendario</h2><div class="text-sm text-[var(--color-text-secondary)]">4<!-- --> próximos · <!-- -->1<!-- --> pasados</div></div><div class="flex items-center gap-2 bg-[var(--color-base-100)] rounded-lg p-1"><button class="px-4 py-2 rounded-md transition-all bg-[var(--color-primary)] text-white"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg></button><button class="px-4 py-2 rounded-md transition-all text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)]"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path></svg></button></div></div><div class="bg-[var(--color-base-100)] rounded-xl p-4 md:p-6"><div class="flex items-center justify-between mb-6"><h2 class="text-2xl font-black text-[var(--color-text-primary)]">Octubre<!-- --> <!-- -->2025</h2><div class="flex items-center gap-2"><button class="inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-base-200)] disabled:opacity-50 disabled:cursor-not-allowed text-[var(--color-text-primary)] hover:bg-[var(--color-base-100)] focus:ring-[var(--color-muted)] px-3 py-1.5 text-sm hidden sm:block">Hoy</button><button class="inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-base-200)] disabled:opacity-50 disabled:cursor-not-allowed text-[var(--color-text-primary)] hover:bg-[var(--color-base-100)] focus:ring-[var(--color-muted)] px-3 py-1.5 text-sm" aria-label="Mes anterior"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button><button class="inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-[var(--color-base-200)] disabled:opacity-50 disabled:cursor-not-allowed text-[var(--color-text-primary)] hover:bg-[var(--color-base-100)] focus:ring-[var(--color-muted)] px-3 py-1.5 text-sm" aria-label="Mes siguiente"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button></div></div><div class="grid grid-cols-7 gap-2 mb-2"><div class="text-center text-xs font-bold text-[var(--color-text-secondary)] uppercase py-2">Dom</div><div class="text-center text-xs font-bold text-[var(--color-text-secondary)] uppercase py-2">Lun</div><div class="text-center text-xs font-bold text-[var(--color-text-secondary)] uppercase py-2">Mar</div><div class="text-center text-xs font-bold text-[var(--color-text-secondary)] uppercase py-2">Mié</div><div class="text-center text-xs font-bold text-[var(--color-text-secondary)] uppercase py-2">Jue</div><div class="text-center text-xs font-bold text-[var(--color-text-secondary)] uppercase py-2">Vie</div><div class="text-center text-xs font-bold text-[var(--color-text-secondary)] uppercase py-2">Sáb</div></div><div class="grid grid-cols-7 gap-px bg-[var(--color-base-200)] rounded-lg overflow-hidden"><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">28</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">29</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">30</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">1</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">2</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">3</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">4</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">5</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">6</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">7</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">8</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">9</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">10</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">11</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">12</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">13</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">14</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">15</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">16</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">17</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">18</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">19</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">20</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">21</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">22</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">23</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">24</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">25</span><span class="text-xs text-[var(--color-primary)] font-bold bg-[var(--color-primary)]/10 px-2 py-0.5 rounded-full">1</span></div><div class="px-2 pb-2 space-y-1"><button class="
+                          w-full text-left px-2 py-1 rounded text-xs
+                          bg-orange-500/20 text-orange-400 border border-orange-500/50
+                          hover:brightness-110 transition-all
+                          border-l-2 border-l-[var(--color-primary)]
+                        " title="Conferencia: DevOps en la Práctica - 09:00"><div class="font-medium truncate">Conferencia: DevOps en la Práctica</div><div class="text-xs opacity-75">09:00</div></button></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">26</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">27</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                ring-2 ring-inset ring-[var(--color-primary)]
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  bg-[var(--color-primary)] text-white rounded-full w-8 h-8 flex items-center justify-center
+                ">28</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">29</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">30</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                cursor-pointer hover:bg-[var(--color-base-200)]
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-primary)]
+                ">31</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">1</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">2</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">3</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">4</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">5</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">6</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">7</span></div></div><div class="
+                relative bg-[var(--color-base-100)] transition-all
+                min-h-[120px] sm:min-h-[140px] md:min-h-[160px] lg:min-h-[180px] xl:min-h-[200px]
+                opacity-40 cursor-default
+                
+                
+              "><div class="flex items-center justify-between p-2"><span class="
+                  text-sm font-bold
+                  text-[var(--color-text-secondary)]
+                ">8</span></div></div></div><div class="mt-6 pt-4 border-t border-[var(--color-base-200)]"><div class="flex flex-wrap items-center justify-center gap-3 md:gap-4 text-xs"><div class="flex items-center gap-2"><div class="w-3 h-3 rounded ring-2 ring-[var(--color-primary)]"></div><span class="text-[var(--color-text-secondary)] font-medium">Hoy</span></div><div class="h-4 w-px bg-[var(--color-base-200)] hidden sm:block"></div><div class="flex items-center gap-2"><div class="w-3 h-3 rounded bg-blue-500/40"></div><span class="text-[var(--color-text-secondary)]">Workshop</span></div><div class="flex items-center gap-2"><div class="w-3 h-3 rounded bg-purple-500/40"></div><span class="text-[var(--color-text-secondary)]">Hackathon</span></div><div class="flex items-center gap-2"><div class="w-3 h-3 rounded bg-green-500/40"></div><span class="text-[var(--color-text-secondary)]">Meetup</span></div><div class="flex items-center gap-2"><div class="w-3 h-3 rounded bg-cyan-500/40"></div><span class="text-[var(--color-text-secondary)]">Webinar</span></div></div><div class="mt-3 text-center text-xs text-[var(--color-text-secondary)] opacity-70"><span class="hidden md:inline">Haz hover sobre un día para ver detalles • </span>Click en un evento para ver más información</div></div></div></div><!--astro:end--></astro-island> </div> </section>  </div>  </main> <footer class="bg-[var(--color-base-200)] border-t border-[var(--color-base-100)] mt-auto"> <div class="max-w-7xl mx-auto px-6 py-12"> <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8"> <!-- Brand --> <div class="col-span-1"> <img src="/logo_cod.png" alt="Coders & Co." class="h-10 mb-4"> <p class="text-[var(--color-text-secondary)] text-sm">
+Comunidad de desarrolladores apasionados por la tecnología y el aprendizaje continuo.
+</p> </div> <!-- Resources --> <div> <h3 class="font-black text-[var(--color-text-primary)] mb-4">Recursos</h3> <ul class="space-y-2"> <li> <a href="/recursos" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm"> Documentación </a> </li><li> <a href="/recursos?type=tutorial" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm"> Tutoriales </a> </li><li> <a href="/recursos?type=tool" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm"> Herramientas </a> </li> </ul> </div> <!-- Community --> <div> <h3 class="font-black text-[var(--color-text-primary)] mb-4">Comunidad</h3> <ul class="space-y-2"> <li> <a href="/comunidad" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm"> Miembros </a> </li><li> <a href="/calendario" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm"> Eventos </a> </li><li> <a href="/repositorios" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm"> Repositorios </a> </li> </ul> </div> <!-- Social --> <div> <h3 class="font-black text-[var(--color-text-primary)] mb-4">Síguenos</h3> <div class="flex gap-4"> <a href="#" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors" aria-label="GitHub"> <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"> <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path>   </svg> </a><a href="#" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors" aria-label="Discord"> <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">  <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path>  </svg> </a><a href="#" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors" aria-label="Twitter"> <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">   <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path> </svg> </a> </div> </div> </div> <div class="border-t border-[var(--color-base-100)] pt-8 flex flex-col md:flex-row justify-between items-center gap-4"> <p class="text-[var(--color-text-secondary)] text-sm">
+© 2025 Coders & Co. Todos los derechos reservados.
+</p> <div class="flex gap-6"> <a href="/privacy" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm">
+Privacidad
+</a> <a href="/terms" class="text-[var(--color-text-secondary)] hover:text-[var(--color-primary)] transition-colors text-sm">
+Términos
+</a> </div> </div> </div> </footer> </div> </body></html>

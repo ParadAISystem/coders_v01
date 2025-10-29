@@ -1,0 +1,1 @@
+function s(o,e){let t=0,n=null;return function(...i){const a=Date.now(),u=a-t;u>=e?(t=a,o(...i)):(n&&clearTimeout(n),n=setTimeout(()=>{t=Date.now(),o(...i)},e-u))}}function l(){return typeof window>"u"?!1:"ontouchstart"in window||navigator.maxTouchPoints>0||navigator.msMaxTouchPoints>0}export{l as i,s as t};
